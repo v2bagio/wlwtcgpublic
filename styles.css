@@ -228,7 +228,8 @@
   .newshero { min-height:200px; background-size:cover; background-position:center;
               background-color:#123322; display:flex; align-items:flex-end; }
   .newshero-scrim { width:100%; padding:18px; display:flex; flex-direction:column;
-              background:linear-gradient(transparent, rgba(0,0,0,.78)); }
+              color:#fff; background:linear-gradient(rgba(8,32,25,.78), rgba(8,32,25,.96)); }
+  .newshero-scrim > .muted { color:#e4f2ec; }
   .newsthumb { height:120px; background-size:cover; background-position:center;
               border-radius:8px; margin-bottom:10px; background-color:#10202a; }
   .overlay { position:fixed; inset:0; background:rgba(0,0,0,.72); display:flex; align-items:flex-start;
