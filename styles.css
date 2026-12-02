@@ -426,3 +426,18 @@ button.ghost:not(.ovbtn):not(:disabled):hover {
   background:#dce9e4;
   border-color:#526e60;
 }
+
+.cracha > .overlay > .modal:has(> div:first-child > .section-title + button.ovbtn) {
+  background:#f7faf8;
+  color:#18362c;
+  border:1px solid #b8cbc1;
+  border-radius:16px;
+  padding:20px;
+  box-sizing:border-box;
+  box-shadow:0 16px 44px #142e2838;
+}
+.cracha > .overlay > .modal:has(> div:first-child > .section-title + button.ovbtn) button.ovbtn {
+  background:#edf4f0;
+  color:#214c3e;
+  border-color:#829b90;
+}
