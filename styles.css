@@ -1,5 +1,5 @@
 :root {
-    --bg:#ece1cd; --panel:#faf4e8; --panel2:#f3ead8; --line:#d3c4a6;
+    --bg:#dce9e4; --panel:#faf4e8; --panel2:#f3ead8; --line:#d3c4a6;
     --text:#23291b; --muted:#6f6753; --accent:#1f6e49; --amber:#e6a53c;
 
     /* WildLens design system (Claude Design) — tokens aditivos */
@@ -359,10 +359,10 @@
   --bg:#dce9e4; --panel:#f7faf8; --panel2:#edf4f0; --line:#c3d2ca;
   --text:#142e28; --muted:#526558; --accent:#166049; --amber:#ffc35a;
 }
-body {
-  background-color:var(--bg);
-  background-image:repeating-radial-gradient(ellipse at 105% 15%,transparent 0 26px,#27523b07 27px 28px,transparent 29px 45px);
+html, body, body > footer {
+  background:var(--bg);
 }
+body {min-height:100vh}
 .wrap {max-width:1160px;padding-inline:clamp(14px,3vw,36px)}
 .panel,.auth {border:1px solid var(--line);border-radius:18px;background:var(--panel);box-shadow:0 8px 25px #243c2510}
 .section-title {color:#325b45;font-weight:900;letter-spacing:.085em}
