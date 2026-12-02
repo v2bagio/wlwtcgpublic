@@ -385,18 +385,23 @@ button:focus-visible,.tab:focus-visible,a:focus-visible,input:focus-visible,sele
 .panel:has(#wlc_land) {
   position:relative;isolation:isolate;overflow:hidden;text-align:left!important;
   padding:clamp(24px,5vw,66px);min-height:375px;border:0;border-radius:24px;
-  background:linear-gradient(90deg,#f7faf8 0%,#f7faf8f5 33%,#f7faf8cc 45%,transparent 67%),url("https://jpwaszlegloctkrfvpca.supabase.co/storage/v1/object/public/fotos/panthera_onca_jmay%20(1).jpg") right 40% / cover no-repeat,#c3d2ca;
+  background:var(--panel);
+}
+.panel:has(#wlc_land)::before {
+  content:"";position:absolute;inset:0 0 0 46%;z-index:-1;
+  background:url("https://jpwaszlegloctkrfvpca.supabase.co/storage/v1/object/public/fotos/rabo-branco-de-garganta-rajada_acosta.jpg") center / cover no-repeat;
 }
 .panel:has(#wlc_land)>div:first-child {align-items:flex-start!important}
 .panel:has(#wlc_land)>div:nth-child(2) {font:italic 600 clamp(24px,3vw,38px)/1.2 Georgia,serif!important}
 .panel:has(#wlc_land)>p {width:42%;margin:10px 0 0!important;color:#284738;line-height:1.5}
 .panel:has(#wlc_land)>button {background:#164c39;color:#fffbea;border-radius:999px}
 .panel:has(#wlc_land)>button::after {content:" →";margin-left:14px}
-.panel:has(#wlc_land)::after {content:"Panthera onca  ·  © Joares May";position:absolute;bottom:12px;right:14px;color:white;background:#102a24e8;padding:5px 10px;border-radius:6px;font:italic 13px Georgia,serif}
+.panel:has(#wlc_land)::after {content:"Phaethornis eurynome  ·  © Alan da Costa";position:absolute;bottom:12px;right:14px;color:white;background:#102a24e8;padding:5px 10px;border-radius:6px;font:italic 13px Georgia,serif}
 @media(max-width:680px){
  .wrap:has(#wlc_land){display:block}
  .wrap:has(#wlc_land)>.panel{margin-bottom:12px}
- .panel:has(#wlc_land){padding:210px 20px 24px;background-position:center,center top;background-size:100% 100%,auto 265px;background-color:#f7faf8;background-image:linear-gradient(0deg,#f7faf8 0%,#f7faf8 49%,transparent 70%),url("https://jpwaszlegloctkrfvpca.supabase.co/storage/v1/object/public/fotos/panthera_onca_jmay%20(1).jpg")}
+ .panel:has(#wlc_land){padding:0 20px 24px}
+ .panel:has(#wlc_land)::before{position:static;display:block;width:calc(100% + 40px);margin:0 -20px 18px;aspect-ratio:3/2}
  .panel:has(#wlc_land)>p{width:auto}
  .panel:has(#wlc_land)::after{top:10px;right:10px;bottom:auto}
  .tabs .tab{padding:9px;font-size:13px}
