@@ -520,3 +520,7 @@ button.ghost:not(.ovbtn):not(:disabled):hover {
 [data-theme=dark] .seg button.on{background:#386b52;color:white}
 [data-theme=dark] :is(button,a,input,textarea,select,.tab):focus-visible{outline:3px solid #ffcb75;outline-offset:2px}
 @media(max-width:480px){.topbar .stats{row-gap:8px}.wl-prefs button.ghost{padding-inline:7px}}
+
+/* Keep the printed field label legible independently of the surrounding UI. */
+[data-theme=dark] .tcard.framed .plate { background:#e5eee6; }
+.match-result-photo { display:block; width:100%; max-width:260px; aspect-ratio:63/88; object-fit:contain; background:var(--panel2); border-radius:8px; }
