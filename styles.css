@@ -443,12 +443,30 @@ button.ghost:not(.ovbtn):not(:disabled):hover {
   border-color:#829b90;
 }
 
-.cardback,.packback,.bback {background:radial-gradient(ellipse at 48% 38%,#eaffed 0%,#b5e2d2 48%,#67ad9e 100%);border-color:#297765;}
-.cardback-inner {color:#123e32;}
-.cardback-sub {color:#245845;}
-
+.cardback,.packback,.bback {
+  position:relative;
+  box-sizing:border-box;
+  border-color:#46725a;
+  background:
+    repeating-radial-gradient(ellipse at 110% 110%, transparent 0 15px, #bad2b312 16px, transparent 17px 25px),
+    linear-gradient(145deg,#275a43,#153d30 56%,#102f27);
+}
+.cardback::before,.packback::before,.bback::before {
+  content:""; position:absolute; inset:3%; border:1px solid #b5c99c70;
+  border-radius:inherit; pointer-events:none;
+}
+.cardback-inner,.packback img,.bback img {position:relative;}
+.cardback-sub {color:#d0e3ce;}
 .cardback-inner img,.packback img {max-width:88%;object-fit:contain;}
-.cardback-inner img:first-child,.packback img:first-child,.bback img {background:#fffef6;border-radius:17%;padding:4%;box-sizing:content-box;}
+.cardback-inner img:first-child,.packback img:first-child,.bback img {
+  padding:8%; box-sizing:content-box; border-radius:50%;
+  background:#dcead6; box-shadow:0 0 0 2px #27533f,0 0 0 3px #a7bd95;
+}
+.cardback-inner img[src$="word.svg"],.packback img[src$="word.svg"] {
+  filter:brightness(0) invert(95%) sepia(9%) saturate(430%) hue-rotate(52deg);
+}
+.bback img {padding:3px;}
+
 
 .photo-application{display:grid;gap:.85rem;max-width:46rem;margin:1rem 0 1.6rem}
 .photo-application label{font-weight:800}
