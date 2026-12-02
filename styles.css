@@ -402,3 +402,22 @@ button:focus-visible,.tab:focus-visible,a:focus-visible,input:focus-visible,sele
  .tabs .tab{padding:9px;font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){button{transition:none}}
+
+/* Superfície dos diálogos que apresentam o conteúdo diretamente no modal. */
+.overlay > .modal:has(> .section-title) {
+  background:var(--panel);
+  color:var(--text);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:20px;
+  box-shadow:0 16px 44px #142e2838;
+}
+button.ghost:not(.ovbtn) {
+  background:#edf4f0;
+  color:#214c3e;
+  border-color:#829b90;
+}
+button.ghost:not(.ovbtn):not(:disabled):hover {
+  background:#dce9e4;
+  border-color:#526e60;
+}
