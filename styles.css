@@ -448,3 +448,12 @@ button.ghost:not(.ovbtn):not(:disabled):hover {
 
 .cardback-inner img,.packback img {max-width:88%;object-fit:contain;}
 .cardback-inner img:first-child,.packback img:first-child,.bback img {background:#fffef6;border-radius:17%;padding:4%;box-sizing:content-box;}
+
+.photo-application{display:grid;gap:.85rem;max-width:46rem;margin:1rem 0 1.6rem}
+.photo-application label{font-weight:800}
+.photo-application p{margin:0}
+.photo-application textarea{box-sizing:border-box;width:100%;min-height:8rem;padding:.85rem;font:inherit;color:#173a32;background:#fff;border:1px solid #75998a;border-radius:.7rem;resize:vertical}
+.photo-application button{justify-self:start}
+.wild-footer{display:flex;align-items:center;flex-wrap:wrap;gap:.85rem 1.25rem;margin:2rem 0 1rem;padding:1.25rem clamp(1rem,3vw,2rem);background:linear-gradient(110deg,#12382f,#205747);color:#fff;border-radius:1rem;border-top:4px solid #75b89b}
+.wild-footer strong{margin-right:auto}.wild-footer a,.wild-footer summary{color:#f0ffef;text-underline-offset:.22em}.wild-footer summary{cursor:pointer}
+@media(max-width:600px){.wild-footer strong,.wild-footer a[href="mailto:vbagios@gmail.com"]{flex-basis:100%}.photo-application button{width:100%}}
