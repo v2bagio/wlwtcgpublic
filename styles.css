@@ -488,14 +488,17 @@ button.ghost:not(.ovbtn):not(:disabled):hover {
 .topbar:has(.field-brand) .stats{align-self:center;padding:12px 16px}
 @media(max-width:760px){.field-brand{flex-basis:100%;min-height:92px}.topbar:has(.field-brand) .stats{padding:9px 12px;gap:8px;width:100%;box-sizing:border-box}.field-brand .field-name{height:25px}}
 
-.field-brand{flex-basis:370px;padding-right:0}
-.field-brand::before{content:none}
-.field-brand > div{min-width:0}
-.field-photo{order:1;margin:0 0 0 auto;align-self:stretch;flex:0 0 clamp(90px,16vw,175px);display:grid;grid-template-rows:90px auto;align-content:center;background:#12352b}
-.field-photo img{width:100%;height:100%;object-fit:contain;display:block}
-.field-photo figcaption{text-align:center;color:#edf5ed;font:10px/1.4 sans-serif;padding:2px}
-@media(max-width:760px){.field-brand{flex-basis:100%}.field-photo{grid-template-rows:74px auto;flex-basis:clamp(88px,29vw,150px)}}
 
+.field-brand{flex-basis:390px;min-height:156px}
+.field-brand::before{content:none}
+.field-brand > div{min-width:0;max-width:46%;z-index:1}
+.field-brand #wlc_top{position:relative;z-index:1}
+.field-brand .muted{background:transparent;padding:0}
+.field-photo{position:absolute;inset:0 0 0 auto;width:60%;margin:0;overflow:hidden}
+.field-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--desk-crop)}
+.field-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#183e30,rgba(24,62,48,.8) 9%,transparent 43%),linear-gradient(0deg,#081a13db,transparent 30%)}
+.field-photo figcaption{position:absolute;z-index:1;bottom:5px;right:8px;max-width:90%;color:white;text-align:right;font:11px/1.25 var(--font-body);text-shadow:0 1px 3px #000}
+@media(max-width:760px){.field-brand{flex-basis:100%;min-height:148px}.field-photo img{object-position:var(--mobile-crop)}.field-brand>div{max-width:38%}.field-photo figcaption{max-width:85%}}
 .wl-prefs{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto;white-space:nowrap}
 .wl-prefs button.ghost{padding:5px 8px;min-height:32px;font-size:12px;line-height:1.2}
 .wl-prefs button.ghost[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -2px var(--accent);font-weight:800}
