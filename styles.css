@@ -495,3 +495,25 @@ button.ghost:not(.ovbtn):not(:disabled):hover {
 .field-photo img{width:100%;height:100%;object-fit:contain;display:block}
 .field-photo figcaption{text-align:center;color:#edf5ed;font:10px/1.4 sans-serif;padding:2px}
 @media(max-width:760px){.field-brand{flex-basis:100%}.field-photo{grid-template-rows:74px auto;flex-basis:clamp(88px,29vw,150px)}}
+
+.wl-prefs{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto;white-space:nowrap}
+.wl-prefs button.ghost{padding:5px 8px;min-height:32px;font-size:12px;line-height:1.2}
+.wl-prefs button.ghost[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -2px var(--accent);font-weight:800}
+.wl-theme span{margin-right:4px;font-size:15px}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101c19;--panel:#192b25;--panel2:#22382f;--text:#ecf4ed;--muted:#b4c8bd;--line:#41594c;--accent:#88d8af;--amber:#ffcb75;--wl-inset:#22382f;--border-strong:#749382;--on-accent:#10281e;--accent-ink:#b0e9c9;--amber-ink:#ffd087}
+[data-theme=dark] .topbar:has(.field-brand),[data-theme=dark] .cracha>.overlay>.modal:has(>div:first-child>.section-title+button.ovbtn){background:var(--panel);color:var(--text);border-color:var(--line)}
+[data-theme=dark] .section-title{color:#a9dfbf}
+[data-theme=dark] button{background-color:#306a50;color:#f3faf5}
+[data-theme=dark] button.ghost:not(.ovbtn),[data-theme=dark] .cracha>.overlay>.modal button.ovbtn.ghost{background:#263d34;color:var(--text);border-color:#658270}
+[data-theme=dark] button.ghost:not(.ovbtn):not(:disabled):hover,[data-theme=dark] .navmenu-item.on,[data-theme=dark] .navmenu-item:not(.off):hover{background:#345444;color:#fff}
+[data-theme=dark] :is(input,select,textarea),[data-theme=dark] .photo-application textarea{background:var(--panel2);color:var(--text);border-color:var(--line)}
+[data-theme=dark] :is(input,textarea)::placeholder{color:#a9beb1}
+[data-theme=dark] .enc .statrow .stat,[data-theme=dark] .pbar{background:var(--panel2)}
+[data-theme=dark] .ok{color:#8ddda5}[data-theme=dark] .err{color:#ffa99e}
+[data-theme=dark] a{color:#a4deca}
+[data-theme=dark] .panel:has(#wlc_land)>p{color:var(--muted)}
+[data-theme=dark] :is(.auth,.panel:has(#wlc_land)) img[src$="word.svg"]{filter:brightness(0) invert(94%)}
+[data-theme=dark] :is(.auth,.panel:has(#wlc_land)) img[src$="mark.svg"]{background:#dcead6;border-radius:12%;padding:3px}
+[data-theme=dark] .seg button.on{background:#386b52;color:white}
+[data-theme=dark] :is(button,a,input,textarea,select,.tab):focus-visible{outline:3px solid #ffcb75;outline-offset:2px}
+@media(max-width:480px){.topbar .stats{row-gap:8px}.wl-prefs button.ghost{padding-inline:7px}}
