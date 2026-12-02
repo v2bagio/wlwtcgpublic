@@ -441,3 +441,10 @@ button.ghost:not(.ovbtn):not(:disabled):hover {
   color:#214c3e;
   border-color:#829b90;
 }
+
+.cardback,.packback,.bback {background:radial-gradient(ellipse at 48% 38%,#eaffed 0%,#b5e2d2 48%,#67ad9e 100%);border-color:#297765;}
+.cardback-inner {color:#123e32;}
+.cardback-sub {color:#245845;}
+
+.cardback-inner img,.packback img {max-width:88%;object-fit:contain;}
+.cardback-inner img:first-child,.packback img:first-child,.bback img {background:#fffef6;border-radius:17%;padding:4%;box-sizing:content-box;}
