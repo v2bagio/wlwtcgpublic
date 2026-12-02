@@ -353,3 +353,52 @@
   @media (max-width:560px){
     .crh-seals { margin-left:0; align-items:center; flex-direction:row; gap:9px; flex-basis:100%; }
   }
+
+/* WildLens — atlas de campo */
+:root {
+  --bg:#e8ede3; --panel:#fffdf5; --panel2:#eff2e6; --line:#c7d0b9;
+  --text:#142e28; --muted:#526558; --accent:#166049; --amber:#ffc35a;
+}
+body {
+  background-color:var(--bg);
+  background-image:radial-gradient(ellipse at 8% 4%,#f7efd7 0,transparent 45%),repeating-radial-gradient(ellipse at 105% 15%,transparent 0 26px,#27523b09 27px 28px,transparent 29px 45px);
+}
+.wrap {max-width:1160px;padding-inline:clamp(14px,3vw,36px)}
+.panel,.auth {border:1px solid var(--line);border-radius:18px;background:var(--panel);box-shadow:0 8px 25px #243c2510}
+.section-title {color:#325b45;font-weight:900;letter-spacing:.085em}
+button:not(.ghost):not(:disabled) {box-shadow:inset 0 1px 0 #ffffff38,0 2px 0 #17392d40}
+button {border-radius:10px;transition:transform .15s,box-shadow .15s,background-color .15s}
+button:not(:disabled):active {transform:translateY(1px)}
+button:focus-visible,.tab:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {outline:3px solid #bf7723;outline-offset:3px}
+.topbar {background:#fffdf5;border-radius:18px 18px 0 0;border:1px solid var(--line);border-top:4px solid #28684d;margin-bottom:0;padding:18px clamp(12px,2vw,24px)}
+.topbar .stats {gap:12px}
+.tabs {background:#143b32;border-radius:0 0 16px 16px;border:0;padding:8px;gap:3px;box-shadow:0 6px 18px #17392d24}
+.tabs .tab {border:0;border-radius:8px;color:#e9f0e4;font-weight:800;padding:10px 12px}
+.tabs .tab:hover {background:#295447;color:white}
+.tabs .tab.active {background:#ffca69;color:#213b2e;box-shadow:inset 0 -2px #ac782c}
+.navmenu {border-radius:12px;border-top:3px solid #d89c45;box-shadow:0 12px 26px #17392d38}
+.navmenu-item.on,.navmenu-item:not(.off):hover {background:#dcebdc;color:#164536}
+.wrap:has(#wlc_land) {display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
+.wrap:has(#wlc_land)>div {margin-bottom:0}
+.wrap:has(#wlc_land)>:first-child,.wrap:has(#wlc_land)>:last-child,.panel:has(#wlc_land) {grid-column:1/-1}
+.wrap:has(#wlc_land)>.panel:nth-child(3) {grid-row:span 2}
+.panel:has(#wlc_land) {
+  position:relative;isolation:isolate;overflow:hidden;text-align:left!important;
+  padding:clamp(24px,5vw,66px);min-height:375px;border:0;border-radius:24px;
+  background:linear-gradient(90deg,#f5f1df 0%,#f5f1dff5 33%,#f5f1dfcc 45%,transparent 67%),url("https://jpwaszlegloctkrfvpca.supabase.co/storage/v1/object/public/fotos/panthera_onca_jmay%20(1).jpg") right 40% / cover no-repeat,#c7d0b9;
+}
+.panel:has(#wlc_land)>div:first-child {align-items:flex-start!important}
+.panel:has(#wlc_land)>div:nth-child(2) {font:italic 600 clamp(24px,3vw,38px)/1.2 Georgia,serif!important}
+.panel:has(#wlc_land)>p {width:42%;margin:10px 0 0!important;color:#284738;line-height:1.5}
+.panel:has(#wlc_land)>button {background:#164c39;color:#fffbea;border-radius:999px}
+.panel:has(#wlc_land)>button::after {content:" →";margin-left:14px}
+.panel:has(#wlc_land)::after {content:"Panthera onca  ·  © Joares May";position:absolute;bottom:12px;right:14px;color:white;background:#102a24e8;padding:5px 10px;border-radius:6px;font:italic 13px Georgia,serif}
+@media(max-width:680px){
+ .wrap:has(#wlc_land){display:block}
+ .wrap:has(#wlc_land)>.panel{margin-bottom:12px}
+ .panel:has(#wlc_land){padding:210px 20px 24px;background-position:center,center top;background-size:100% 100%,auto 265px;background-color:#f5f1df;background-image:linear-gradient(0deg,#f5f1df 0%,#f5f1df 49%,transparent 70%),url("https://jpwaszlegloctkrfvpca.supabase.co/storage/v1/object/public/fotos/panthera_onca_jmay%20(1).jpg")}
+ .panel:has(#wlc_land)>p{width:auto}
+ .panel:has(#wlc_land)::after{top:10px;right:10px;bottom:auto}
+ .tabs .tab{padding:9px;font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
