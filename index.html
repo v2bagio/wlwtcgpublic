@@ -17,5 +17,15 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
 <script src="app.min.js"></script>
+<footer style="text-align:center;padding:1rem"><button id="photo-open" type="button">Painel do fotógrafo</button></footer>
+<dialog id="photo-panel" aria-labelledby="photo-title" style="width:min(34rem,90vw);max-height:85vh;overflow:auto;padding:1rem;border-radius:12px">
+<button type="button" data-close style="float:right">Fechar</button><h2 id="photo-title">Painel do fotógrafo</h2>
+<form hidden><p><label>Crédito na carta <input name="credit" required maxlength="100"></label></p>
+<p><label>Espécie <select name="species" required></select></label></p>
+<p><label>Foto (até 12 MB) <input type="file" name="photo" accept="image/jpeg,image/png,image/webp" required></label></p>
+<p><label><input type="checkbox" name="consent" required> Sou o autor e autorizo o uso desta foto nas cartas WildLens com o crédito informado.</label></p>
+<button type="submit">Enviar para revisão</button></form>
+<p role="status"></p><ul></ul><button data-more type="button" hidden>Carregar mais</button></dialog>
+<script src="photographer-panel.js"></script>
 </body>
 </html>
