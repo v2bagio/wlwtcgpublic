@@ -524,3 +524,46 @@ button.ghost:not(.ovbtn):not(:disabled):hover {
 /* Keep the printed field label legible independently of the surrounding UI. */
 [data-theme=dark] .tcard.framed .plate { background:#e5eee6; }
 .match-result-photo { display:block; width:100%; max-width:260px; aspect-ratio:63/88; object-fit:contain; background:var(--panel2); border-radius:8px; }
+
+/* Retorno dos links de autenticação */
+body:has(.wl-auth-return) {
+  background: radial-gradient(ellipse at 82% 8%, #e8e6c5, transparent 48%),
+              linear-gradient(145deg, #bbd3c3, #e8efe4 58%, #d0e0d6);
+  min-height: 100vh;
+}
+#root:has(.wl-auth-return) {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: clamp(14px, 4vw, 40px);
+}
+.auth.wl-auth-return {
+  position: relative;
+  width: min(100%, 28rem);
+  margin: 0;
+  padding: clamp(20px, 5vw, 38px);
+  border: 1px solid #bbcaaf;
+  border-top: 5px solid var(--accent);
+  border-radius: 24px;
+  background: linear-gradient(160deg, #fffdf5, #faf4e8);
+  box-shadow: 0 22px 60px -26px #244d35;
+}
+.wl-confirm {
+  margin-top: 24px;
+  padding-top: 26px;
+  border-top: 1px solid #d9d8c3;
+  text-align: center;
+}
+.wl-confirm.confirmed::before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: #e0efdf url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='m7 16 6 6 12-13' stroke='%231f6e49' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 28px no-repeat;
+}
+.wl-confirm h2 { color: var(--accent-ink); font: 900 clamp(1.6rem, 6vw, 2rem)/1.15 var(--font-display); margin: 0; }
+.wl-confirm p { color: #535c4c; margin: 10px 0 20px; }
+.wl-confirm button { width: 100%; min-height: 44px; border-radius: 12px; background: var(--accent); color: white; }
+.wl-auth-return :focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 3px; }
