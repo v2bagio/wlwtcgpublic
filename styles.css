@@ -571,3 +571,32 @@ body:has(.wl-auth-return) {
 .wl-auth-return img[src="brand/word.svg"] {
   filter: brightness(0) saturate(100%) invert(20%) sepia(26%) saturate(946%) hue-rotate(97deg);
 }
+
+/* Quiz hub */
+.quiz-home,.quiz-modes{display:grid;gap:16px}
+.quiz-daily,.quiz-mode,.quiz-progress{min-width:0;border:1px solid var(--line);border-radius:var(--radius-card);background:var(--panel);color:var(--text)}
+.quiz-daily{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;padding:clamp(18px,3vw,30px);border-top:3px solid var(--accent)}
+.quiz-home :is(h2,h3),.quiz-home p{margin:0}
+.quiz-daily-main,.quiz-quota,.quiz-mode{display:grid;align-content:start;justify-items:start;gap:12px}
+.quiz-home h2{font:800 clamp(1.55rem,3vw,2rem)/1.15 var(--font-display)}
+.quiz-home h3{font:800 1.15rem/1.25 var(--font-display)}
+.quiz-home p,.quiz-progress small,.quiz-quota small{line-height:1.5;color:var(--muted)}
+.quiz-home button{min-height:42px;white-space:normal}
+.quiz-quota{border-left:1px solid var(--line);padding-left:24px;gap:6px}
+.quiz-quota h3{font-size:1rem}
+.quiz-quota>strong{font-size:1.6rem;line-height:1.2}
+.quiz-quota strong small{font-size:.9rem}
+.quiz-quota p,.quiz-mode>p{font-size:.92rem}
+.quiz-progress{display:grid;gap:8px;padding:16px 20px}
+.quiz-progress-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
+.quiz-progress progress{width:100%;height:8px;accent-color:var(--accent)}
+.quiz-modes{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.quiz-mode{padding:20px;grid-template-rows:auto 1fr auto}
+.quiz-mode:has([aria-expanded=true]),.quiz-mode:has(section[aria-label]){grid-column:1/-1}
+.quiz-mode:has([aria-expanded=true]) .quiz-field,.quiz-mode section[aria-label]{width:100%;min-width:0}
+.quiz-field fieldset{margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:8px;min-width:0}
+.quiz-field input[type=radio]{width:1rem;height:1rem;padding:0;margin:0 .35rem 0 0;vertical-align:middle;accent-color:var(--accent)}
+.quiz-field blockquote{margin:12px 0;padding:12px;border-left:3px solid var(--accent);background:var(--panel2)}
+.quiz-field h3{margin:16px 0 8px}
+.panel>.quiz-progress{margin-bottom:16px}
+@media(max-width:680px){.quiz-modes,.quiz-daily{grid-template-columns:minmax(0,1fr)}.quiz-quota{border-left:0;border-top:1px solid var(--line);padding:14px 0 0}.quiz-daily{gap:18px}.quiz-home,.quiz-modes{gap:12px}.quiz-mode{padding:16px}}
