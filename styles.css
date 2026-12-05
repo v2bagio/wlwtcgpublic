@@ -567,3 +567,7 @@ body:has(.wl-auth-return) {
 .wl-confirm p { color: #535c4c; margin: 10px 0 20px; }
 .wl-confirm button { width: 100%; min-height: 44px; border-radius: 12px; background: var(--accent); color: white; }
 .wl-auth-return :focus-visible { outline: 3px solid var(--accent-ink); outline-offset: 3px; }
+
+.wl-auth-return img[src="brand/word.svg"] {
+  filter: brightness(0) saturate(100%) invert(20%) sepia(26%) saturate(946%) hue-rotate(97deg);
+}
